@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsc-payload-lens"
+version = "1.0.0"
+description = "Measure saved HTML, inline Next.js Flight frames, styles, head markup and gzip budgets offline."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Future Edge Group FZE"}]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["nextjs", "rsc", "html", "performance", "react"]
+
+[project.scripts]
+rsc-payload-lens = "rsc_payload_lens:main"
+
+[project.urls]
+Source = "https://github.com/TheFutureEdge/rsc-payload-lens"
+Issues = "https://github.com/TheFutureEdge/rsc-payload-lens/issues"
+
+[tool.setuptools]
+py-modules = ["rsc_payload_lens"]
